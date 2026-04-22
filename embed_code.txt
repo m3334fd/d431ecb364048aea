@@ -1,0 +1,10 @@
+Video URL:
+https://m3334fd.github.io/player/?list=https://raw.githubusercontent.com/m3334fd/d431ecb364048aea/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://m3334fd.github.io/player/?list=https://raw.githubusercontent.com/m3334fd/d431ecb364048aea/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/652f30c89e7a25783564bfa9761ddeb9.ass
+  - eng (Signs & Songs): https://user-images.dizzyhost.tech/subtitles/7754d88832e9b02ee5ffe7a8fb932b38.ass
+  - eng (Dialogue): https://user-images.dizzyhost.tech/subtitles/f95a201c5e4a55d8aae7df2ee5e45493.ass
